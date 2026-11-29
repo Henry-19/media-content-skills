@@ -48,6 +48,16 @@ AI voice models fail on acronyms, numbers, and tech jargon. Always apply these t
 - **Strategic Pauses:** Insert `...` or `<break time="300ms"/>` immediately before revealing punchlines.
 - **Emphasis:** Capitalize key stressed syllables or words to force dynamic inflection.
 
+### 3.1 Open-Source Local TTS Stack & Segmented Prosody (Vietnamese / Multilingual)
+When cloud APIs (ElevenLabs, Edge-TTS) are unavailable, rate-limited, or require zero-cost offline execution:
+- **Recommended Open-Source Engines:**
+  - **Piper TTS (ONNX):** Ultra-fast CPU synthesis with zero API keys (e.g., community Vietnamese voices such as `doof-ferb/nghitts-copy`).
+  - **VieNeu-TTS (`pnnbao97/VieNeu-TTS`):** Local CPU/GPU (GGUF/ONNX) Vietnamese TTS supporting 48 kHz output, 3–8s zero-shot voice cloning, and emotional cues.
+  - **F5-TTS (`SWivid/F5-TTS`) & VietVoice-TTS (`nguyenvulebinh/VietVoice-TTS`):** Diffusion-based prosody cloning and regional Vietnamese accents (Northern/Central/Southern).
+- **Loanword Phonetic Sanitation (Non-English Models):** Pure Vietnamese models (e.g., Piper) spell out raw English acronyms/terms letter-by-letter. Keep on-screen text in standard English (`token`, `API`, `JSON`, `GitHub`), but transliterate the spoken TTS script phonetically so delivery stays fluid.
+- **Scene-Segmented Pacing (Anti-Monotone Rule):** Never synthesize an entire 30–60s narration in one monolithic call. Split by scene/sentence, vary `length_scale` slightly (faster on hooks, deliberate on metrics/CTA), and inject explicit silence gaps (`0.30s–0.50s`) between clauses and scene transitions.
+- **Safe FFmpeg Mixing:** Resample all stems to `48000 Hz` before `amix`, and avoid unbounded `apad` filters with `-shortest` (generate bounded SFX tracks matching exact video duration).
+
 ---
 
 ## 4. Execution Protocol: Generating Audio Production Package

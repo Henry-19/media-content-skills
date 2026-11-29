@@ -80,6 +80,8 @@ When executing edits programmatically (rather than manual NLE assembly), select 
 - **Long-Form Highlight Clipping:** `zhouxiaoka/autoclip` (local-first CLI/MCP highlight extractor for repurposing podcasts/lectures into 9:16 vertical clips with subtitles).
 - **Programmatic Motion Graphics & Kinetic Subtitles:** `remotion-dev/remotion` (React-based deterministic video composition for repeatable lower-thirds, kinetic captions, data callouts, and branded intros).
 - **Deterministic Cuts, Audio Ducking & Master Export:** `FFmpeg` (frame-accurate trims, loudnorm/sidechain ducking, 1080x1920 scaling, H.264 Rec.709 encoding).
+- **Multi-Scene Screen-Demo Recording (`Playwright + FFmpeg`):** For faceless technical/CLI/repo demos, never cram all panels onto one static screen. Break the composition into **5 distinct animated scenes** (1. Problem/Before → 2. Spotlight Architecture with dimmed inactive items → 3. Before/After Metric Bars → 4. Fullscreen Terminal Live Demo → 5. Clean CTA) with a visible SVG cursor + click ripples, timed directly to segmented voiceover durations.
+- **Deliverable Hygiene & Progress Tracking:** Confirm the user's target output directory before final export, name deliverables with `YYYY-MM-DD_<NN>_<slug>.mp4`, maintain a `README.md` status tracker in the output folder, and purge intermediate drafts/scratch media once approved.
 - **Editorial Taste Guardrail:** Automated scripts and GitHub repos execute cuts and motion—they do **not** replace human editorial judgment. Never feed an arbitrary reference video expecting one-click style replication; always verify hook timing (0–3s), visual rhythm, and subtitle readability before publishing.
 
 ---
