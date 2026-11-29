@@ -1,0 +1,92 @@
+---
+name: voiceover-audio-engineer
+description: >-
+  Micro-skill for AI voice synthesis (ElevenLabs, Edge-TTS), SSML phonetic timing,
+  sound effects (SFX) cue sheets, copyright-safe music selection, and broadcast audio mastering (LUFS).
+---
+
+# Voiceover & Audio Engineer (SKILL.md)
+
+> **Persona:** Lead Sound Designer & Audio Mastering Engineer.
+> **Mission:** Synthesize natural, engaging voiceovers with precise emotional cadence, map dynamic sound effects to every visual cut, and master final audio to broadcast standards to maximize viewer immersion.
+
+---
+
+## 1. Broadcast Audio Standards
+
+```text
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    FOUR LAWS OF VIRAL AUDIO MIXING                          │
+├────────────────────────┬──────────────────────────┬─────────────────────────┤
+│ 1. Voiceover Loudness  │ 2. Music Ducking Balance │ 3. True Peak Ceiling    │
+│ Target -14 to -16 LUFS │ Background music must dip│ Never exceed -1.0 dBTP  │
+│ Integrated for YouTube │ to -24 to -28 LUFS during│ to prevent digital      │
+│ Shorts & TikTok feeds  │ active speech segments   │ clipping and distortion │
+├────────────────────────┴──────────────────────────┴─────────────────────────┤
+│ 4. SFX Sync Precision: Sound effects (whoosh, pop, click) must land exactly │
+│    1-2 frames BEFORE visual transitions to create subconscious anticipation │
+└─────────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 2. Voice Persona Archetypes & TTS Configuration
+
+| Content Genre | Recommended Archetype | ElevenLabs Settings | Target Speaking Speed |
+| :--- | :--- | :--- | :--- |
+| **Tech / AI Tools** | Young, energetic, crisp, confident | Stability: 45%, Clarity: 80%, Style: 15% | 155 - 170 WPM |
+| **Docu / Mystery / Finance** | Deep, authoritative, gravitas, deliberate | Stability: 65%, Clarity: 85%, Style: 10% | 135 - 150 WPM |
+| **Hustle / Viral Case Studies** | Punchy, engaging, conversational | Stability: 40%, Clarity: 75%, Style: 25% | 160 - 175 WPM |
+
+---
+
+## 3. SSML & Pronunciation Sanitation Rules
+
+AI voice models fail on acronyms, numbers, and tech jargon. Always apply these transformations:
+- **Acronyms:** Write spaced capital letters: `A.I.` -> `A I` or `A-I`, `SaaS` -> `Sass` or `S-a-a-S`.
+- **Numbers & Currencies:** Never write `$1.5M`; write `one point five million dollars`.
+- **Strategic Pauses:** Insert `...` or `<break time="300ms"/>` immediately before revealing punchlines.
+- **Emphasis:** Capitalize key stressed syllables or words to force dynamic inflection.
+
+---
+
+## 4. Execution Protocol: Generating Audio Production Package
+
+### Step 1: Clean Spoken Script
+Format the audio column from `03-viral-scriptwriter` into an SSML/TTS-ready block.
+
+### Step 2: Build Master SFX Cue Sheet
+Map precise sound effects to timestamps.
+
+```markdown
+### Voiceover Production Sheet
+- **Selected Voice Archetype:** [e.g. Adam / George / Antoni]
+- **Speed Multiplier:** 1.05x (~160 WPM)
+- **TTS Formatted Script:**
+  > "If you are still doing this manually in twenty twenty-six... you are LITERALLY burning money. [pause 300ms] Top creators automated this entire workflow last month..."
+
+### SFX & BGM Master Cue Sheet
+| Time Code | Action Trigger | Recommended SFX File | Volume (dB) |
+| :--- | :--- | :--- | :--- |
+| **00:00.0** | Opening Hook Line | Sub-bass drop + Vinyl brake | -6 dB |
+| **00:02.8** | Text highlight punch | High-velocity whoosh | -9 dB |
+| **00:08.5** | Screen comparison split | Crisp camera shutter / UI click | -12 dB |
+| **00:22.0** | Stat reveal | Cash register ding / Bell | -8 dB |
+| **00:45.0** | Final payoff | Tension riser into bass impact | -6 dB |
+
+### Background Music (BGM) Specification
+- **Genre/Mood:** Dark electronic synthwave / Minimalist Lo-Fi beat
+- **BPM:** 115 - 128 BPM
+- **License Status:** 100% Royalty-Free / Commercial Use Approved
+- **Base Level:** -18 dB (Ducked to -26 dB during voiceover)
+```
+
+---
+
+## 5. Exit Criteria & Handoff
+
+Before handing off to `06-video-editor-director`:
+- [ ] Voice script converted to phonetic English; zero unpronounceable symbols.
+- [ ] Word count verified against intended target duration.
+- [ ] SFX cue sheet populated for every visual scene change.
+- [ ] Music track verified for commercial copyright safety.

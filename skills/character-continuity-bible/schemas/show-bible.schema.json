@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Archive-09 Minimalist Mascot Show Bible Manifest",
+  "universe_id": "ARCHIVE_09_MYSTERY",
+  "bible_version": "2.0.0",
+  "style_lock": {
+    "style_id": "STYLE_MINIMAL_MASCOT_V1",
+    "name": "Minimalist 2D Stick-Figure Mascot over Real Stock Footage",
+    "cost_profile": "Zero ongoing AI image cost for characters; static transparent PNG sprites layered over free real-world stock photos/videos (Pexels, Pixabay, Wikimedia)",
+    "palette": {
+      "marker_outline": "#0B0D12",
+      "head_fill": "#FFFFFF",
+      "khang_torso": "#2B4C7E",
+      "linh_torso": "#B83232",
+      "archivist_torso": "#3E4E3A",
+      "highlight_yellow": "#FFE600",
+      "accent_red": "#D93838"
+    },
+    "broll_sources_priority": [
+      "1_free_stock_video_pexels_pixabay",
+      "2_public_domain_archival_photos_wikimedia",
+      "3_optional_free_tier_cloud_ai_only_when_stock_unavailable"
+    ]
+  },
+  "localization_profiles": {
+    "primary": {
+      "locale": "vi-VN",
+      "channel_brand": "Ho So So 09",
+      "subtitle_font": "Montserrat-Black",
+      "fallback_font": "Oswald-Bold",
+      "caption_chars_per_line": 24
+    },
+    "clone": {
+      "locale": "en-US",
+      "channel_brand": "Archive 09 Case Files",
+      "subtitle_font": "Montserrat-Black",
+      "fallback_font": "TheBoldFont",
+      "caption_chars_per_line": 22
+    }
+  },
+  "characters": [
+    {
+      "char_id": "CHAR_01_KHANG",
+      "display_names": {
+        "vi-VN": "Minh Khang",
+        "en-US": "Marcus Vance"
+      },
+      "role": "Lead Investigator",
+      "archetype": "Calm, relatable stick-mascot host guiding viewers through bizarre mysteries",
+      "immutable_tokens": "Minimalist 2D stick-figure mascot, round white head, bold black marker outline, messy dark charcoal hair tuft, simple black rectangular glasses, flat slate-blue torso, thin black stick arms",
+      "reference_sheet": "assets/reference-sheets/cast_minimal_mascot_sheet.png",
+      "sprite_dir": "assets/sprites/char_01_khang",
+      "sprites": [
+        "char_01_khang_neutral_left.png",
+        "char_01_khang_thinking_left.png",
+        "char_01_khang_shocked_left.png",
+        "char_01_khang_excited_left.png",
+        "char_01_khang_scared_left.png",
+        "char_01_khang_smirk_left.png"
+      ],
+      "voice_lock": {
+        "vi-VN": {
+          "engine": "edge-tts",
+          "edge_tts_voice": "vi-VN-NamMinhNeural",
+          "rate": "-2%",
+          "pitch": "-4Hz",
+          "audio_filter": "highpass=f=80,acompressor=threshold=-18dB:ratio=3:attack=20:release=100,loudnorm=I=-15:TP=-1.0:LRA=7"
+        },
+        "en-US": {
+          "engine": "edge-tts",
+          "edge_tts_voice": "en-US-ChristopherNeural",
+          "rate": "+0%",
+          "pitch": "-2Hz",
+          "audio_filter": "highpass=f=80,acompressor=threshold=-18dB:ratio=3:attack=20:release=100,loudnorm=I=-15:TP=-1.0:LRA=7"
+        }
+      }
+    },
+    {
+      "char_id": "CHAR_02_LINH",
+      "display_names": {
+        "vi-VN": "Linh Chi",
+        "en-US": "Elena Lin"
+      },
+      "role": "Forensic Fact-Checker",
+      "archetype": "Fast-talking skeptic who interrupts with weird facts and timeline contradictions",
+      "immutable_tokens": "Minimalist 2D stick-figure mascot, round white head, bold black marker outline, simple black bob hair with bangs, flat crimson-red torso, thin black stick arms",
+      "reference_sheet": "assets/reference-sheets/cast_minimal_mascot_sheet.png",
+      "sprite_dir": "assets/sprites/char_02_linh",
+      "sprites": [
+        "char_02_linh_neutral_left.png",
+        "char_02_linh_curious_left.png",
+        "char_02_linh_shocked_left.png",
+        "char_02_linh_skeptical_left.png",
+        "char_02_linh_warning_left.png"
+      ],
+      "voice_lock": {
+        "vi-VN": {
+          "engine": "edge-tts",
+          "edge_tts_voice": "vi-VN-HoaiMyNeural",
+          "rate": "+3%",
+          "pitch": "+0Hz",
+          "audio_filter": "highpass=f=90,acompressor=threshold=-18dB:ratio=3:attack=15:release=90,loudnorm=I=-15:TP=-1.0:LRA=7"
+        },
+        "en-US": {
+          "engine": "edge-tts",
+          "edge_tts_voice": "en-US-AriaNeural",
+          "rate": "+4%",
+          "pitch": "+0Hz",
+          "audio_filter": "highpass=f=90,acompressor=threshold=-18dB:ratio=3:attack=15:release=90,loudnorm=I=-15:TP=-1.0:LRA=7"
+        }
+      }
+    },
+    {
+      "char_id": "CHAR_03_ARCHIVIST",
+      "display_names": {
+        "vi-VN": "The Archivist",
+        "en-US": "The Archivist"
+      },
+      "role": "Cryptic Twist Narrator",
+      "archetype": "Mysterious elder mascot delivering hidden twists over vintage radio audio",
+      "immutable_tokens": "Minimalist 2D stick-figure mascot, round white head, bold black marker outline, simple silver-gray swept hair, small round glasses, flat dark olive-green sweater torso, thin black stick arms",
+      "reference_sheet": "assets/reference-sheets/cast_minimal_mascot_sheet.png",
+      "sprite_dir": "assets/sprites/char_03_archivist",
+      "sprites": [
+        "char_03_archivist_neutral_left.png",
+        "char_03_archivist_warning_left.png",
+        "char_03_archivist_smirk_left.png"
+      ],
+      "voice_lock": {
+        "vi-VN": {
+          "engine": "edge-tts",
+          "edge_tts_voice": "vi-VN-NamMinhNeural",
+          "rate": "-10%",
+          "pitch": "-12Hz",
+          "audio_filter": "highpass=f=320,lowpass=f=3400,acompressor=threshold=-20dB:ratio=4,loudnorm=I=-15:TP=-1.0:LRA=5"
+        },
+        "en-US": {
+          "engine": "edge-tts",
+          "edge_tts_voice": "en-US-GuyNeural",
+          "rate": "-8%",
+          "pitch": "-10Hz",
+          "audio_filter": "highpass=f=320,lowpass=f=3400,acompressor=threshold=-20dB:ratio=4,loudnorm=I=-15:TP=-1.0:LRA=5"
+        }
+      }
+    }
+  ],
+  "dual_format_specs": {
+    "long_form_16x9": {
+      "resolution": "1920x1080",
+      "fps": 30,
+      "duration_seconds": [360, 600],
+      "host_zone": "bottom_right_or_left_corner_overlay",
+      "evidence_zone": "fullscreen_real_stock_video_or_photo",
+      "caption_margin_bottom_px": 72
+    },
+    "shorts_9x16": {
+      "resolution": "1080x1920",
+      "fps": 60,
+      "duration_seconds": [45, 58],
+      "evidence_zone": "fullscreen_vertical_stock_or_photo",
+      "host_zone": "bottom_left_above_safe_zone",
+      "forbidden_ui_margins_percent": {
+        "top": 15,
+        "right": 18,
+        "bottom": 20
+      }
+    }
+  }
+}

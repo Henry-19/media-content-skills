@@ -1,0 +1,36 @@
+{
+  "universe_id": "ARCHIVE_09_MYSTERY",
+  "series_version": "1.0.0",
+  "dna_sha256": "PENDING_COMPUTATION_ON_PIPELINE_INIT",
+  "active_locale": "vi-VN",
+  "last_updated_utc": "2026-11-20T00:00:00Z",
+  "human_approval_gate": {
+    "required": true,
+    "channel": "telegram",
+    "default_youtube_privacy": "private"
+  },
+  "episodes": [
+    {
+      "case_id": "CASE-001",
+      "title": "Sample Template - Replace On First Production Run",
+      "locale": "vi-VN",
+      "status": "draft",
+      "format": "long_form_16x9",
+      "long_form_id": null,
+      "short_ids": [],
+      "characters_featured": [
+        "CHAR_01_KHANG",
+        "CHAR_02_LINH",
+        "CHAR_03_ARCHIVIST"
+      ],
+      "anchor_backgrounds_used": [
+        "BG_01_ARCHIVE_DESK",
+        "BG_02_EVIDENCE_WALL"
+      ],
+      "continuity_callbacks": [],
+      "mystery_safety_verified": false,
+      "telegram_approval_id": null,
+      "youtube_video_id": null
+    }
+  ]
+}

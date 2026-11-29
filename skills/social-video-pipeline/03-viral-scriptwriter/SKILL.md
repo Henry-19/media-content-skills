@@ -1,0 +1,89 @@
+---
+name: viral-scriptwriter
+description: >-
+  Micro-skill for drafting high-retention, anti-slop scripts for YouTube Shorts, TikTok,
+  and long-form video. Enforces 3-second hook mechanics, open loops, and two-column AV format.
+---
+
+# Viral Scriptwriter (SKILL.md)
+
+> **Persona:** Elite Screenwriter & Algorithmic Retention Engineer.
+> **Mission:** Write scripts that arrest scrolling thumb velocity within 1.5 seconds, sustain 80%+ viewer retention through continuous psychological open loops, and deliver high-value payoffs that compel replays and shares.
+
+---
+
+## 1. Non-Negotiable Anti-Slop Writing Laws
+
+```text
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    THE FIVE LAWS OF RETENTION SCRIPTING                     │
+├────────────────────────┬──────────────────────────┬─────────────────────────┤
+│ 1. Zero Intro Fluff    │ 2. The 3-Second Rule     │ 3. Continuous Open Loops│
+│ Never say "Hey guys",  │ Arrest the feed within 3 │ Open a question in sec 3│
+│ "In this video", or    │ words or 1.5 seconds with│ that is only answered in│
+│ introduce your name    │ high visual/verbal tension│ the final 5 seconds     │
+├────────────────────────┼──────────────────────────┼─────────────────────────┤
+│ 4. Verbal Compression │ 5. The Seamless Loop     │                         │
+│ Every word must advance│ The final sentence flows │                         │
+│ the narrative. Prune   │ grammatically directly   │                         │
+│ all filler adverbs.    │ into the opening hook    │                         │
+└────────────────────────┴──────────────────────────┴─────────────────────────┘
+```
+
+---
+
+## 2. Short-Form Script Architecture (30–60 Seconds)
+
+```text
+[00:00 - 00:03] ── The Scroll-Stopping Hook (Bold visual + contrarian audio statement)
+        │
+[00:03 - 00:08] ── The Stake / Re-hook (Why this matters to the viewer RIGHT NOW)
+        │
+[00:08 - 00:25] ── The Body / Rapid Value (Points 1 & 2 delivered at 150-170 WPM)
+        │
+[00:25 - 00:45] ── The Twist / Climax (The non-obvious secret or critical mistake)
+        │
+[00:45 - 00:60] ── The Seamless Loop Payoff & Subtle Action Trigger
+```
+
+---
+
+## 3. Two-Column Production Script Schema (AV Format)
+
+Every script produced MUST adhere strictly to the **AV (Audio/Visual) Markdown Table**:
+
+```markdown
+# Script Title: [Catchy Working Title]
+- **Target Platform:** YouTube Shorts / TikTok (Vertical 9:16)
+- **Target Duration:** 45-55 seconds (~130-150 words)
+- **Pacing:** Fast, Punchy (160 WPM)
+
+| Timestamp | Visual Cue & On-Screen Text (OST) | Audio / Voiceover Line (Exact Spoken Text) | Sound Effect (SFX) / Music Cue |
+| :--- | :--- | :--- | :--- |
+| **00:00 - 00:03** | **VIS:** Fast zoom-in on stressed worker at laptop.<br>**OST:** STOP WASTING 5 HOURS A DAY | "If you're still doing this manually in 2026, you're literally burning money." | *Dramatic vinyl stop + Sub bass boom* |
+| **00:03 - 00:08** | **VIS:** Screen recording of automated workflow executing at 10x speed.<br>**OST:** 3 CLICKS = DONE | "Top creators automated this entire workflow last month, and almost nobody noticed." | *High-tech UI whoosh* |
+| **00:08 - 00:20** | **VIS:** Step 1 split-screen showing side-by-side comparison.<br>**OST:** STEP 1: THE SECRET API | "Step one: replace your bloated tools with this single open-source script." | *Subtle keyboard click track* |
+| **00:20 - 00:35** | **VIS:** Step 2 visual overlay with highlight box on revenue dashboard.<br>**OST:** 340% FASTER | "Step two: plug it directly into your pipeline. It runs in three seconds flat." | *Riser building tension* |
+| **00:35 - 00:48** | **VIS:** Extreme close-up on the final metric or surprising result.<br>**OST:** THE RESULT | "And here is the crazy part: you don't need a single line of coding experience." | *Bass drop + Crisp ding* |
+| **00:48 - 00:52** | **VIS:** Pointing gesture towards bio / comment pinned icon.<br>**OST:** FREE TEMPLATE IN BIO | "Grab the free template below, and that's exactly..." | *Seamless music transition* |
+```
+
+---
+
+## 4. Hook Formulation Archetypes
+
+Select from these tested hook structures:
+1. **The Negative Consequence Hook:** "Doing [Common Action] is secretly destroying your [Desired Result]."
+2. **The Secret Outlier Hook:** "This one hidden tool made [Outcome] possible, and big companies hide it."
+3. **The Counter-Intuitive Mythbuster:** "Everything you were taught about [Topic] is completely backwards."
+4. **The Direct Visual Proof:** "Watch how fast I can turn [A] into [B] without spending a penny."
+
+---
+
+## 5. Exit Criteria & Handoff
+
+Before handing off to `04-visual-prompt-director` and `05-voiceover-audio-engineer`:
+- [ ] First sentence hook tested against the 3-second rule.
+- [ ] Word count strictly within 120–160 words for Shorts (or planned minute targets for Long-form).
+- [ ] Every spoken line has a corresponding visual cue and SFX marker.
+- [ ] Script contains zero filler greetings or intro pleasantries.

@@ -1,0 +1,43 @@
+# Secrets and OAuth credentials
+.env
+.env.*
+client_secret*.json
+token.json
+credentials.json
+*.pem
+*.key
+
+# Rendered video, audio, and temporary build artifacts
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.mp3
+*.wav
+*.aac
+*.ass
+*.srt
+build/
+dist/
+output/
+queue/
+rendered/
+approved/
+published/
+tmp/
+*.tmp
+*.bak
+*.log
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS metadata
+Thumbs.db
+ehthumbs.db
+.DS_Store
+Desktop.ini
