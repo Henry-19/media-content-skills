@@ -78,6 +78,12 @@ Select from these tested hook structures:
 3. **The Counter-Intuitive Mythbuster:** "Everything you were taught about [Topic] is completely backwards."
 4. **The Direct Visual Proof:** "Watch how fast I can turn [A] into [B] without spending a penny."
 
+### 4.1 Humanizer & Anti-AI-Prose Hygiene
+Before finalizing any spoken script, caption, or narration (distilled from `blader/humanizer` / Wikipedia's *Signs of AI Writing*):
+- **Ban Telltale AI Clichés:** Strip robotic filler phrases (*"delve into"*, *"tapestry"*, *"game-changer"*, *"in today's fast-paced world"*, *"it's not just X, it's Y"*, *"unlock the power of"*).
+- **Break Robotic Symmetry:** Vary sentence length and rhythm; replace repetitive 3-item rhetorical lists and overly formal transitions (*"Furthermore"*, *"Moreover"*, *"In conclusion"*) with direct conversational speech.
+- **Read-Aloud Compression:** If a line sounds unnatural when spoken aloud in one breath, rewrite it in plain vernacular matching the creator's voice.
+
 ---
 
 ## 5. Exit Criteria & Handoff
