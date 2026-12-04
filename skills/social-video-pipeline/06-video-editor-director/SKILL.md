@@ -34,7 +34,8 @@ description: >-
 
 Subtitles account for up to 70% of silent mobile viewing retention:
 - **Font Selection:** Ultra-bold, clean sans-serif (`The Bold Font`, `Montserrat Black`, `Futura Bold`).
-- **Word Chunking:** Never display complete sentences. Display only **1 to 3 words** simultaneously.
+- **Word Chunking & Whisper Sync:** Never display complete sentences. Display only **1 to 3 words** simultaneously; when `Whisper` word timestamps are available and verified, use them to align chunks (falling back to transcript/scene timestamps).
+- **Readable Motion Physics (Whip-In → `easeOutBack` → Time Plateau):** Never let kinetic text fly off-screen before the viewer can read it. Enter with crisp acceleration, settle with a controlled `easeOutBack` spring, and hold on a readable **"Time Plateau"** (`>= 0.8s` for 1–3 word chunks); pair `Bold 700` headlines with `Light 300` or `Italic Serif` accents for editorial contrast.
 - **Color Highlighting:**
   - Base text: Pure White (`#FFFFFF`) with dark drop shadow and 2px black stroke.
   - Emotion / Excitement: Neon Yellow (`#FFE600`) or Bright Cyan (`#00F0FF`).
@@ -81,14 +82,14 @@ When executing edits programmatically (rather than manual NLE assembly), select 
   - `heygen-com/hyperframes` (HTML/CSS/GSAP timeline rendering via headless Chrome + FFmpeg for deterministic motion graphics and kinetic captions).
   - `lemomo-ai/lemo-opuscar` (code-rendered short-film styles using frame-by-frame browser rendering + royalty-free sample music + TTS with zero generative video API cost).
   - `remotion-dev/remotion` (React-based deterministic video composition for repeatable lower-thirds, kinetic captions, data callouts, and branded intros).
-- **Long-Form Highlight Clipping & Agentic Video Localization:** `zhouxiaoka/autoclip` (local-first CLI/MCP highlight extractor). Never dump an entire hour-long raw video into the LLM context window—localize timestamps via transcript/scene index first, then inspect only target clips/frames.
+- **Long-Form Highlight Clipping & Agentic Video Localization:** `zhouxiaoka/autoclip` (local-first CLI/MCP highlight extractor) and `petergyang/video-short` (MIT, raw-recording-to-short automation with B-roll, captions, and music). Never dump an entire hour-long raw video into the LLM context window—localize timestamps via transcript/scene index first, then inspect only target clips/frames.
 - **Native Motion Graphics via After Effects MCP:** For editable keyframe/UI promo animations inside Adobe After Effects, emit a structured scene-by-scene storyboard first, drive AE via verified open-source MCP servers (`kumoproductions/mcp-aftereffects` with atomic undo groups & file IPC, or `TheLlamainator/after-effects-mcp` / `dha-aa/ae-motion`), and inspect single-frame previews before full render.
 - **3D Previs & Generative Shot Orchestration (Optional, Paid APIs):** `HBAI-Ltd/Toonflow-app` (White-Box 3D Previs + shot breakdown) or `crisng95/flowkit` (Google Flow bridge) — always verify per-shot Veo3/API costs and disclose AI-generated media labels before publishing.
 - **Deterministic Cuts, Audio Ducking & Master Export:** `FFmpeg` (frame-accurate trims, loudnorm/sidechain ducking, 1080x1920 scaling, H.264 Rec.709 encoding).
 - **Multi-Scene Screen-Demo Recording (`Playwright + FFmpeg`):** For faceless technical/CLI/repo demos, never cram all panels onto one static screen. Break the composition into **5 distinct animated scenes** (1. Problem/Before → 2. Spotlight Architecture with dimmed inactive items → 3. Before/After Metric Bars → 4. Fullscreen Terminal Live Demo → 5. Clean CTA) with a visible SVG cursor + click ripples, timed directly to segmented voiceover durations.
 - **Deliverable Hygiene & Progress Tracking:** Confirm the user's target output directory before final export, name deliverables with `YYYY-MM-DD_<NN>_<slug>.mp4`, maintain a `README.md` status tracker in the output folder, and purge intermediate drafts/scratch media once approved.
 - **Declarative HTML + `video-spec.md` → MP4 Pipeline:** Inspired by `heygen-com/hyperframes` and `feicaiclub/video-spec-builder`, for motion-graphics explainers or product launches, author a second-by-second `video-spec.md` storyboard and render clean HTML/CSS/SVG scenes directly to 60fps MP4 via headless Chromium/HyperFrames + FFmpeg audio muxing for frame-accurate typography and animations.
-- **Editorial Taste Guardrail:** Automated scripts and GitHub repos execute cuts and motion—they do **not** replace human editorial judgment. Never feed an arbitrary reference video expecting one-click style replication; always verify hook timing (0–3s), visual rhythm, and subtitle readability before publishing.
+- **Editorial Taste & Platform-Compliance Guardrail:** Automated scripts and GitHub repos execute cuts and motion—they do **not** replace human editorial judgment. Scope rapid `~0.6s`–`1.5s` beats to background B-roll/visual-only changes so caption plateaus stay readable, never feed an arbitrary reference video expecting one-click style replication, and verify original human commentary, licensed/original assets, and platform AI-disclosure compliance before publishing. Always verify hook timing (0–3s), visual rhythm, and subtitle readability.
 
 ---
 
