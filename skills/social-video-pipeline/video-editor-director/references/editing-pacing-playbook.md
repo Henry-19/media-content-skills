@@ -9,8 +9,8 @@
 
 ## FFmpeg Direct Render Command (Automated Batching)
 ```bash
-# Normalize and merge vertical video with audio master
-ffmpeg -i scene_video.mp4 -i master_audio.wav -c:v libx264 -preset slow -crf 18 -c:a aac -b:a 320k -pix_fmt yuv420p -shortest final_short_master.mp4
+# Normalize audio (-14 LUFS social target, -1.0 dBTP) and merge vertical video
+ffmpeg -y -i scene_video.mp4 -i master_audio.wav -c:v libx264 -preset slow -crf 18 -af "loudnorm=I=-14:TP=-1.0:LRA=11" -c:a aac -b:a 320k -pix_fmt yuv420p -movflags +faststart -shortest final_short_master.mp4
 ```
 
 ## The 4 Dopamine Triggers in Editing

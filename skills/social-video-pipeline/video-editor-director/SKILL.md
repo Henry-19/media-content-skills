@@ -1,8 +1,9 @@
 ---
 name: video-editor-director
 description: >-
-  Micro-skill for video editing direction, fast-paced retention cuts (1.5s–2.5s pacing),
-  kinetic subtitles/typography, B-roll overlays, pattern interrupts, and platform export specs.
+  Directs retention-driven video post-production: cut pacing, kinetic captions, B-roll,
+  and platform export specs. Use when assembling an edited short/long-form master from
+  scripts and raw clips.
 ---
 
 # Video Editor Director (SKILL.md)
@@ -77,7 +78,7 @@ For each scene from `03-viral-scriptwriter` and `04-visual-prompt-director`, for
 - **Color Space:** Rec.709 / sRGB
 
 ### 4.1 Programmatic Execution Toolchain & Editorial Guardrail
-When executing edits programmatically (rather than manual NLE assembly), select the deterministic tool matching the pipeline stage:
+See `references/editing-pacing-playbook.md` for FFmpeg export commands (`-y -movflags +faststart`) and pacing presets. When executing edits programmatically:
 - **Zero-Video-Model Code-to-Video (Highest Cost Efficiency):**
   - `heygen-com/hyperframes` (HTML/CSS/GSAP timeline rendering via headless Chrome + FFmpeg for deterministic motion graphics and kinetic captions).
   - `lemomo-ai/lemo-opuscar` (code-rendered short-film styles using frame-by-frame browser rendering + royalty-free sample music + TTS with zero generative video API cost).
@@ -95,8 +96,24 @@ When executing edits programmatically (rather than manual NLE assembly), select 
 
 ## 5. Exit Criteria & Handoff
 
-Before handing off to `07-packaging-thumbnail-designer`:
-- [ ] Timeline contains zero dead frames or visual pauses $> 2.5$ seconds.
+Before handing off to `packaging-thumbnail-designer`, run `checklists/render-preflight-audit.md` before export:
+- [ ] Timeline contains zero dead frames or visual pauses `> 2.5` seconds.
 - [ ] All subtitles synchronized with vocal delivery; zero typographical errors.
 - [ ] Subtitles tested against TikTok and YouTube Shorts UI overlays.
 - [ ] Master video rendered and verified for smooth 60fps playback without stutter.
+
+## Common Rationalizations
+
+| Excuse | Rebuttal |
+| :--- | :--- |
+| "Dump the whole 1-hour raw video into context." | Localize timestamps via transcript/scene index first, then inspect target clips. |
+| "Skip `-movflags +faststart` on MP4." | Missing `faststart` delays mobile streaming playback until the moov atom downloads. |
+
+## Red Flags
+
+- Dead visual holds `> 2.5` seconds without B-roll, zoom, or pattern interrupt.
+- Subtitles encroaching on TikTok bottom 20% or right 18% UI overlays.
+
+## Verification
+
+- [ ] `checklists/render-preflight-audit.md` passes and `ffprobe` confirms 1080x1920 H.264 `yuv420p` + `-14 LUFS` audio.

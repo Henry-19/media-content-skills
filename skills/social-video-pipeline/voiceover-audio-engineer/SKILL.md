@@ -1,8 +1,9 @@
 ---
 name: voiceover-audio-engineer
 description: >-
-  Micro-skill for AI voice synthesis (ElevenLabs, Edge-TTS), SSML phonetic timing,
-  sound effects (SFX) cue sheets, copyright-safe music selection, and broadcast audio mastering (LUFS).
+  Synthesizes natural AI voiceovers (ElevenLabs, Edge-TTS), builds SFX cue sheets,
+  selects copyright-safe music, and masters audio to broadcast LUFS. Use when producing
+  narration or mastering the audio track for a video.
 ---
 
 # Voiceover & Audio Engineer (SKILL.md)
@@ -13,6 +14,7 @@ description: >-
 ---
 
 ## 1. Broadcast Audio Standards
+*(Targets: `-14 LUFS` integrated for social/TikTok/Shorts, `-16 LUFS` for YouTube long-form, `-1.0 dBTP` ceiling per ITU-R BS.1770 / streaming loudness targets; BGM `-24` to `-28 LUFS` for speech clarity.)*
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -53,7 +55,8 @@ When cloud APIs (ElevenLabs, Edge-TTS) are unavailable, rate-limited, or require
 - **Recommended Open-Source Engines:**
   - **Piper TTS (ONNX):** Ultra-fast CPU synthesis with zero API keys (e.g., community Vietnamese voices such as `doof-ferb/nghitts-copy`).
   - **VieNeu-TTS (`pnnbao97/VieNeu-TTS`):** Local CPU/GPU (GGUF/ONNX) Vietnamese TTS supporting 48 kHz output, 3–8s zero-shot voice cloning, and emotional cues.
-  - **F5-TTS (`SWivid/F5-TTS`) & VietVoice-TTS (`nguyenvulebinh/VietVoice-TTS`):** Diffusion-based prosody cloning and regional Vietnamese accents (Northern/Central/Southern).
+  - **F5-TTS (`SWivid/F5-TTS`):** Flow-matching / diffusion-based zero-shot prosody cloning.
+  - **VietVoice-TTS (`nguyenvulebinh/VietVoice-TTS`):** FastSpeech2-based Vietnamese TTS with regional accents (Northern/Central/Southern).
 - **Loanword Phonetic Sanitation (Non-English Models):** Pure Vietnamese models (e.g., Piper) spell out raw English acronyms/terms letter-by-letter. Keep on-screen text in standard English (`token`, `API`, `JSON`, `GitHub`), but transliterate the spoken TTS script phonetically so delivery stays fluid.
 - **Scene-Segmented Pacing (Anti-Monotone Rule):** Never synthesize an entire 30–60s narration in one monolithic call. Split by scene/sentence, vary `length_scale` slightly (faster on hooks, deliberate on metrics/CTA), and inject explicit silence gaps (`0.30s–0.50s`) between clauses and scene transitions.
 - **Safe FFmpeg Mixing:** Resample all stems to `48000 Hz` before `amix`, and avoid unbounded `apad` filters with `-shortest` (generate bounded SFX tracks matching exact video duration).
@@ -63,7 +66,7 @@ When cloud APIs (ElevenLabs, Edge-TTS) are unavailable, rate-limited, or require
 ## 4. Execution Protocol: Generating Audio Production Package
 
 ### Step 1: Clean Spoken Script
-Format the audio column from `03-viral-scriptwriter` into an SSML/TTS-ready block.
+Install `edge-tts` (`pip install edge-tts`) if using Edge-TTS, and format the audio column from `viral-scriptwriter` into an SSML/TTS-ready block (see `references/tts-audio-mastering.md`).
 
 ### Step 2: Build Master SFX Cue Sheet
 Map precise sound effects to timestamps.
@@ -73,7 +76,7 @@ Map precise sound effects to timestamps.
 - **Selected Voice Archetype:** [e.g. Adam / George / Antoni]
 - **Speed Multiplier:** 1.05x (~160 WPM)
 - **TTS Formatted Script:**
-  > "If you are still doing this manually in twenty twenty-six... you are LITERALLY burning money. [pause 300ms] Top creators automated this entire workflow last month..."
+  > "If you are still doing this manually right now... you are literally burning hours every week. [pause 300ms] Top creators automated this entire workflow last month..."
 
 ### SFX & BGM Master Cue Sheet
 | Time Code | Action Trigger | Recommended SFX File | Volume (dB) |
@@ -95,8 +98,24 @@ Map precise sound effects to timestamps.
 
 ## 5. Exit Criteria & Handoff
 
-Before handing off to `06-video-editor-director`:
-- [ ] Voice script converted to phonetic English; zero unpronounceable symbols.
+Before handing off to `video-editor-director`, run `checklists/audio-compliance-audit.md`:
+- [ ] Voice script converted to phonetic pronunciation; zero unpronounceable symbols.
 - [ ] Word count verified against intended target duration.
 - [ ] SFX cue sheet populated for every visual scene change.
 - [ ] Music track verified for commercial copyright safety.
+
+## Common Rationalizations
+
+| Excuse | Rebuttal |
+| :--- | :--- |
+| "Synthesize the whole 60s script in one TTS call." | Monolithic synthesis sounds flat; segment by scene with explicit `0.30–0.50s` gaps. |
+| "Skip `loudnorm`; the raw TTS sounds loud enough." | Unnormalized audio clips above `-1.0 dBTP` or gets turned down by platform loudness gates. |
+
+## Red Flags
+
+- Raw acronyms (`SaaS`, `API`) or `$1.5M` left unexpanded in non-English TTS input.
+- Mixed sample rates in `amix` or true peak exceeding `-1.0 dBTP`.
+
+## Verification
+
+- [ ] `checklists/audio-compliance-audit.md` passes and mastered audio hits `-14` to `-16 LUFS` with `<= -1.0 dBTP`.

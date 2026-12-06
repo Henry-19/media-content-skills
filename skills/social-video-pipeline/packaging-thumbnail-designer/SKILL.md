@@ -1,14 +1,15 @@
 ---
 name: packaging-thumbnail-designer
 description: >-
-  Micro-skill for high-CTR YouTube thumbnail design, TikTok cover cards, visual contrast engineering,
-  the Rule of 3, and A/B test variant formulation.
+  Engineers high-CTR YouTube thumbnails and TikTok cover cards (Rule of 3, contrast,
+  title-non-repeat) with A/B variant specs. Use when designing thumbnails, cover cards,
+  or A/B packaging variants before publishing.
 ---
 
 # Packaging & Thumbnail Designer (SKILL.md)
 
 > **Persona:** Chief Packaging Director & CTR Optimization Engineer.
-> **Mission:** Engineer click-magnet visual packaging and thumbnail concepts that achieve an 8%+ Click-Through Rate (CTR) on YouTube and visually dominate the TikTok profile grid.
+> **Mission:** Engineer high-contrast visual packaging and thumbnail concepts that target strong Click-Through Rate (CTR) on YouTube and visually dominate the TikTok profile grid.
 
 ---
 
@@ -21,7 +22,7 @@ description: >-
 │ 1. The Rule of 3       │ 2. The Title Non-Repeat  │ 3. The 3-Second Glance  │
 │ A thumbnail must have  │ Never repeat the video   │ A mobile user must get  │
 │ at most 3 focal points:│ title text verbatim on   │ the entire joke, tension│
-│ Subject, Emotion, Item │ the thumbnail image      │ or promise in 0.5 sec   │
+│ Subject, Emotion, Item │ the thumbnail image      │ or promise in <= 3 sec  │
 ├────────────────────────┴──────────────────────────┴─────────────────────────┤
 │ 4. Luminance & Contrast Dominance: High figure-ground contrast; neon accents│
 │    that pop against both pure white and pure dark YouTube UI backgrounds    │
@@ -53,6 +54,11 @@ For TikTok, consistency on the profile grid drives massive back-catalog binge vi
 
 ## 4. Execution Protocol: Generating Thumbnail & Packaging Specs
 
+Follow `references/ctr-thumbnail-formulas.md` (shared highlight palette: `#FFE600` Neon Yellow, `#00F0FF` Bright Cyan, `#00FF66` Neon Lime Green, `#FF3344` Bright Coral Red):
+1. Draft Variant A (curiosity) and Variant B (outcome) respecting Rule of 3 and Title Non-Repeat.
+2. Preview at `150x84px` mobile scale.
+3. **Loop-Back Rule:** If legibility or figure-ground contrast fails at `150x84px`, simplify word count (`<= 3` words) and increase contrast before continuing.
+
 ```markdown
 ### Master Packaging Specification: [Video Title]
 
@@ -79,8 +85,24 @@ For TikTok, consistency on the profile grid drives massive back-catalog binge vi
 
 ## 5. Exit Criteria & Handoff
 
-Before handing off to `08-seo-distribution-optimizer`:
+Before handing off to `seo-distribution-optimizer`, run `checklists/thumbnail-audit.md`:
 - [ ] At least 2 distinct thumbnail variants drafted for YouTube A/B testing.
 - [ ] On-image text strictly limited to 1–4 words; does NOT repeat the video title.
 - [ ] Tested at small preview size (150x84px) to verify legibility on mobile.
 - [ ] TikTok cover frame selected and styled for profile grid cohesion.
+
+## Common Rationalizations
+
+| Excuse | Rebuttal |
+| :--- | :--- |
+| "Put the full 8-word video title on the thumbnail." | Repeating the title wastes visual real estate; use 1–4 punchy contrast words. |
+| "Skip the 150x84px mobile check." | Mobile feeds shrink thumbnails dramatically; unreadable text kills CTR. |
+
+## Red Flags
+
+- More than 3 focal elements or `> 4` words on the thumbnail.
+- Off-palette low-contrast text that blends into dark or light YouTube backgrounds.
+
+## Verification
+
+- [ ] `checklists/thumbnail-audit.md` passes and 2 distinct A/B variants pass `150x84px` legibility check.

@@ -25,9 +25,9 @@ Built for **CPU-only workstations** and **near-zero AI spend**: simple, high-rea
 
 ## 2. B-Roll Acquisition Priority (Cost Waterfall)
 
-1. **Tier 0 — Free Stock Video (`$0`):** Pexels Video API / Pixabay API (200+ requests/hour free) for moody streets, oceans, kitchens, forests, clocks, old books.
+1. **Tier 0 — Free Stock Video (`$0`):** Pexels Video API (200 requests/hour default) / Pixabay API (100 requests/minute default) for moody streets, oceans, kitchens, forests, clocks, old books.
 2. **Tier 0 — Public Domain Archival Photos (`$0`):** Wikimedia Commons / Library of Congress historical photos with slow FFmpeg Ken Burns zoom/pan.
-3. **Optional Fallback (Only when no real photo exists):** One free-tier Cloudflare Workers AI (`@cf/black-forest-labs/flux-1-schnell`) or Google AI Studio Imagen call.
+3. **Optional Fallback (Only when no real photo exists):** One free-tier Cloudflare Workers AI (`@cf/black-forest-labs/flux-1-schnell`) or Vertex AI / Gemini API Imagen call.
 
 ---
 

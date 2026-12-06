@@ -1,14 +1,15 @@
 ---
 name: viral-scriptwriter
 description: >-
-  Micro-skill for drafting high-retention, anti-slop scripts for YouTube Shorts, TikTok,
-  and long-form video. Enforces 3-second hook mechanics, open loops, and two-column AV format.
+  Drafts high-retention, anti-slop scripts for YouTube Shorts, TikTok, and long-form
+  video with 3-second hooks, open loops, and two-column AV format. Use when writing a
+  short-form or long-form video script that must hold retention.
 ---
 
 # Viral Scriptwriter (SKILL.md)
 
 > **Persona:** Elite Screenwriter & Algorithmic Retention Engineer.
-> **Mission:** Write scripts that arrest scrolling thumb velocity within 1.5 seconds, sustain 80%+ viewer retention through continuous psychological open loops, and deliver high-value payoffs that compel replays and shares.
+> **Mission:** Write scripts that arrest scrolling thumb velocity within 1.5 seconds, sustain high viewer retention through continuous psychological open loops, and deliver high-value payoffs that compel replays and shares.
 
 ---
 
@@ -39,7 +40,7 @@ description: >-
         │
 [00:03 - 00:08] ── The Stake / Re-hook (Why this matters to the viewer RIGHT NOW)
         │
-[00:08 - 00:25] ── The Body / Rapid Value (Points 1 & 2 delivered at 150-170 WPM)
+[00:08 - 00:25] ── The Body / Rapid Value (Points 1 & 2 delivered at 145–165 WPM)
         │
 [00:25 - 00:45] ── The Twist / Climax (The non-obvious secret or critical mistake)
         │
@@ -55,12 +56,12 @@ Every script produced MUST adhere strictly to the **AV (Audio/Visual) Markdown T
 ```markdown
 # Script Title: [Catchy Working Title]
 - **Target Platform:** YouTube Shorts / TikTok (Vertical 9:16)
-- **Target Duration:** 45-55 seconds (~130-150 words)
+- **Target Duration:** 45–55 seconds (~120–150 words at 145–165 WPM)
 - **Pacing:** Fast, Punchy (160 WPM)
 
 | Timestamp | Visual Cue & On-Screen Text (OST) | Audio / Voiceover Line (Exact Spoken Text) | Sound Effect (SFX) / Music Cue |
 | :--- | :--- | :--- | :--- |
-| **00:00 - 00:03** | **VIS:** Fast zoom-in on stressed worker at laptop.<br>**OST:** STOP WASTING 5 HOURS A DAY | "If you're still doing this manually in 2026, you're literally burning money." | *Dramatic vinyl stop + Sub bass boom* |
+| **00:00 - 00:03** | **VIS:** Fast zoom-in on stressed worker at laptop.<br>**OST:** STOP WASTING 5 HOURS A DAY | "If you're still doing this manually right now, you're burning hours every week." | *Dramatic vinyl stop + Sub bass boom* |
 | **00:03 - 00:08** | **VIS:** Screen recording of automated workflow executing at 10x speed.<br>**OST:** 3 CLICKS = DONE | "Top creators automated this entire workflow last month, and almost nobody noticed." | *High-tech UI whoosh* |
 | **00:08 - 00:20** | **VIS:** Step 1 split-screen showing side-by-side comparison.<br>**OST:** STEP 1: THE SECRET API | "Step one: replace your bloated tools with this single open-source script." | *Subtle keyboard click track* |
 | **00:20 - 00:35** | **VIS:** Step 2 visual overlay with highlight box on revenue dashboard.<br>**OST:** 340% FASTER | "Step two: plug it directly into your pipeline. It runs in three seconds flat." | *Riser building tension* |
@@ -72,14 +73,14 @@ Every script produced MUST adhere strictly to the **AV (Audio/Visual) Markdown T
 
 ## 4. Hook Formulation Archetypes
 
-Select from these tested hook structures:
+Select from these tested hook structures (see `references/hook-library.md` for more):
 1. **The Negative Consequence Hook:** "Doing [Common Action] is secretly destroying your [Desired Result]."
 2. **The Secret Outlier Hook:** "This one hidden tool made [Outcome] possible, and big companies hide it."
 3. **The Counter-Intuitive Mythbuster:** "Everything you were taught about [Topic] is completely backwards."
 4. **The Direct Visual Proof:** "Watch how fast I can turn [A] into [B] without spending a penny."
 
 ### 4.1 Humanizer & Anti-AI-Prose Hygiene
-Before finalizing any spoken script, caption, or narration (distilled from `blader/humanizer` / Wikipedia's *Signs of AI Writing*):
+Before finalizing any spoken script, caption, or narration (apply `humanizer-anti-slop-writer` if installed, or follow these inline rules):
 - **Ban Telltale AI Clichés:** Strip robotic filler phrases (*"delve into"*, *"tapestry"*, *"game-changer"*, *"in today's fast-paced world"*, *"it's not just X, it's Y"*, *"unlock the power of"*).
 - **Break Robotic Symmetry:** Vary sentence length and rhythm; replace repetitive 3-item rhetorical lists and overly formal transitions (*"Furthermore"*, *"Moreover"*, *"In conclusion"*) with direct conversational speech.
 - **Read-Aloud Compression:** If a line sounds unnatural when spoken aloud in one breath, rewrite it in plain vernacular matching the creator's voice.
@@ -88,8 +89,24 @@ Before finalizing any spoken script, caption, or narration (distilled from `blad
 
 ## 5. Exit Criteria & Handoff
 
-Before handing off to `04-visual-prompt-director` and `05-voiceover-audio-engineer`:
+Before handing off to `visual-prompt-director` and `voiceover-audio-engineer`, run `checklists/script-retention-audit.md`:
 - [ ] First sentence hook tested against the 3-second rule.
-- [ ] Word count strictly within 120–160 words for Shorts (or planned minute targets for Long-form).
+- [ ] Word count strictly within 120–150 words for 45–55s Shorts (or planned minute targets for Long-form).
 - [ ] Every spoken line has a corresponding visual cue and SFX marker.
 - [ ] Script contains zero filler greetings or intro pleasantries.
+
+## Common Rationalizations
+
+| Excuse | Rebuttal |
+| :--- | :--- |
+| "Add a quick 'Hey guys, welcome back' intro." | Opening pleasantries spike immediate swipe-aways in the first 1.5 seconds. |
+| "Skip the Visual/SFX columns for now." | Missing AV cues cause disjointed edits and slow down downstream production. |
+
+## Red Flags
+
+- AI cliché words (`delve`, `game-changer`, `tapestry`) in spoken dialogue.
+- Word count outside 120–150 words for a 45–55s Short.
+
+## Verification
+
+- [ ] `checklists/script-retention-audit.md` passes and read-aloud pacing lands within 145–165 WPM.

@@ -1,10 +1,10 @@
 ---
 name: social-link-knowledge-extractor
 description: >-
-  Multi-platform knowledge distillation and skill-evolution engine for YouTube, TikTok, and
-  Facebook links. Supports hybrid batch extraction (Browser Subagent for carousels/comments +
-  uvx yt-dlp/faster-whisper fallback), independent repo/security verification, 3-way anti-bloat
-  triage, deduplication tracking, and surgical skill upgrades.
+  Multi-platform knowledge distillation and skill-evolution engine for YouTube, TikTok,
+  and Facebook links: hybrid extraction, independent repo/security verification, and
+  3-way anti-bloat triage. Use when the user shares a YouTube/TikTok/Facebook URL or
+  asks to distill video links into knowledge.
 ---
 
 # Social Link Knowledge Extractor v2 (SKILL.md)
@@ -107,9 +107,9 @@ Verify every extracted entity with `gh repo view <owner/repo>` or web search:
 - Append a concise summary to `reports/learnings.md` and record every processed URL + verdict in `reports/processed_links.md`.
 
 ### Stage 6: Runtime Sync & Dual-Repo Publish
-1. Run `sync-skills.ps1 -SkipGitPull` to update local runtime skills.
-2. Commit with **sole author** attribution (zero `Co-authored-by:` trailers) and run standalone `git push`.
-3. Run `publish-public-skills.ps1 -Mode All -Push` to sync public Topic Bundle and Standalone repos (strictly excluding private meta-skills).
+1. Run `scripts/sync-skills.ps1 -SkipGitPull` (if present) to update local runtime skills.
+2. Follow `references/shared/git-policy.md` for sole-author commits and standalone `git push`.
+3. Run `scripts/publish-public-skills.ps1 -Mode All -Push` (if present) to sync public repos, strictly excluding private meta-skills.
 
 ---
 
@@ -118,4 +118,20 @@ Verify every extracted entity with `gh repo view <owner/repo>` or web search:
 - **Respect Platform Access Boundaries:** Never bypass login walls, private account permissions, or CAPTCHAs.
 - **Zero Media Clutter:** Delete all temporary `.mp3`, `.mp4`, `.vtt`, `.srt`, and `.json` scratch files before finishing.
 - **Zero-Hallucination Grounding:** Never invent repo names, URLs, or benchmark numbers not observed in extracted content or verified search output.
+
+## Common Rationalizations
+
+| Excuse | Rebuttal |
+| :--- | :--- |
+| "Just run `yt-dlp` on this TikTok `/photo/` link." | `yt-dlp` misses multi-slide carousel text and pinned comment repo links; use the Browser Subagent. |
+| "Create a brand-new skill for this one cool repo." | Prevent skill sprawl: triage into REJECT / TOOLBOX / INTEGRATE and upgrade existing skills first. |
+
+## Red Flags
+
+- Bypassing login walls or CAPTCHAs instead of pausing for the user.
+- Recommending an unverified GitHub repo without running `gh repo view` / license check.
+
+## Verification
+
+- [ ] `reports/processed_links.md` updated, temporary `.mp3`/`.mp4`/`.vtt`/`.json` files deleted, and every recommended repo verified via `gh repo view`.
 - Run `checklists/knowledge-extraction-audit.md` before finalizing.

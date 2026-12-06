@@ -2,9 +2,10 @@
 
 ## The First 60-Minute Velocity Flywheel
 The first hour dictates algorithmic tier testing:
-1. **Initial Batch (100 impressions):** Evaluates Shown-in-Feed (SIF) vs Swiped and 3-second retention.
-2. **Expansion Batch (1,000 - 10,000 impressions):** Evaluates Average Percentage Viewed (APV) and Like/Share ratios.
-3. **Viral Scale (100,000+ impressions):** Sustained only if completion rate remains above 60% (for Shorts under 40s) or 40% (for videos > 60s).
+*Illustrative heuristics only (platforms do not publish exact thresholds):*
+1. **Initial Batch (~100 impressions):** Evaluates Shown-in-Feed (SIF) vs Swiped and 3-second retention.
+2. **Expansion Batch (~1,000 - 10,000 impressions):** Evaluates Average Percentage Viewed (APV) and Like/Share ratios.
+3. **Viral Scale (~100,000+ impressions):** Typically requires high completion rate (e.g., >60% target for Shorts under 40s or >40% target for >60s videos).
 
 ## FTC & Commercial Disclosure Guidelines
 Whenever including affiliate links or paid product placements:

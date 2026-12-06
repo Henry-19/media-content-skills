@@ -1,9 +1,10 @@
 ---
 name: character-continuity-bible
 description: >-
-  Enforces immutable minimalist 2D stick-mascot character DNA (STYLE_MINIMAL_MASCOT_V1),
-  zero-AI-cost PNG sprite layering over free real-world stock footage, dual-format (16:9 + 9:16) framing,
-  and episodic lore tracking for automated mystery YouTube storytelling channels.
+  Locks immutable minimalist 2D stick-mascot character DNA and episodic lore for
+  automated mystery YouTube channels, with FFmpeg compositing and a Telegram human gate.
+  Use when producing episodes or visuals for an automated mystery channel with a fixed
+  2D mascot.
 ---
 
 # Character Continuity Bible (SKILL.md)
@@ -75,6 +76,7 @@ description: >-
 | `CHAR_03_ARCHIVIST` | The Archivist | The Archivist | Twist Voice | `vi-VN-NamMinhNeural` (`-10%`, `-12Hz` + Radio EQ) / `GuyNeural` |
 
 ### Style Lock (`STYLE_MINIMAL_MASCOT_V1`) & Framing Contracts
+*(See `references/cast-bible-and-dna.md` and `references/visual-style-and-hybrid-compositing.md` for full character specs and compositing layers.)*
 - **Mascot Visuals:** Thick `#0B0D12` marker outlines, flat `#FFFFFF` round heads, muted adult torsos (`#2B4C7E`, `#B83232`, `#3E4E3A`), stick arms, chest-up large scale.
 - **Dynamic Scene Brightness:** Keep **full natural brightness** on daylight, normal-life, or lively B-roll beats; reserve dark vignette/low-key grading strictly for suspense or Archivist twist beats.
 - **16:9 Long-Form (`1920x1080`, `30fps`, 6–10m):** Fullscreen Ken Burns photo/stock video background + mascot sprite anchored in bottom-right or bottom-left corner with subtle pop-in bounce.
@@ -89,10 +91,10 @@ description: >-
 
 ---
 
-## 4. Git Attribution Policy
+## 4. Prerequisites & Git Policy
 
-- **Sole Author Mandate:** All repository commits MUST attribute strictly one author (`Henry <dangthanhdatksst@gmail.com>`).
-- **Zero Co-Author Trailers:** `Co-authored-by:`, bot signatures, or secondary agent attribution trailers are strictly prohibited.
+- **Prerequisites:** `edge-tts`, `ffmpeg`, Pexels/Pixabay API key (optional fallback: Wikimedia Commons), and Telegram bot token for the human approval gate.
+- **Git Policy:** Follow `references/shared/git-policy.md`.
 
 ---
 
@@ -114,3 +116,19 @@ Before transmitting any rendered video to the Telegram approval bot, verify `che
 - [ ] AdSense Mystery Safety Firewall passed with zero graphic violence or defamation triggers.
 - [ ] Both 16:9 and 9:16 safe-zone overlays and `-15 LUFS` vocal mastering verified.
 - [ ] `lore-ledger.json` updated in-place and YouTube upload staged strictly via Telegram approval gate (`private` default).
+
+## Common Rationalizations
+
+| Excuse | Rebuttal |
+| :--- | :--- |
+| "Generate a new AI character image for this episode." | Breaks DNA continuity and burns image budget; reuse locked PNG mascot sprites over free stock B-roll. |
+| "Upload directly as public; Telegram gate is slow." | Unreviewed mystery episodes risk AdSense demonetization; always default to `private` + Telegram approval. |
+
+## Red Flags
+
+- Any `STYLE_NOIR_2D_V1` reference or non-locked character hex colors.
+- Graphic violence, self-harm speculation, or real-person defamation in scripts.
+
+## Verification
+
+- [ ] `checklists/continuity-preflight-audit.md` passes (12/12) and `lore-ledger.json` matches `schemas/show-bible.schema.json` SHA-256.

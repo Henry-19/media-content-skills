@@ -40,7 +40,7 @@ Graphic true-crime phrasing triggers automatic yellow-icon demonetization (`Limi
 | Explicit weapon execution mechanics | Advertiser-unfriendly content | Refer to *"ballistic discrepancies"* or *"unaccounted forensic timing"* without graphic reenactment visuals |
 
 > [!WARNING]
-> Visual prompts under `STYLE_NOIR_2D_V1` must NEVER depict blood pools, corpses, firearms pointed at heads, or distressed minors. Represent danger symbolically via shadows, empty shoes, overturned coffee cups, cracked eyeglasses, or red evidence pins.
+> Visual prompts and mascot compositions under `STYLE_MINIMAL_MASCOT_V1` must NEVER depict blood pools, corpses, firearms pointed at heads, or distressed minors. Represent danger symbolically via shadows, empty shoes, overturned coffee cups, cracked eyeglasses, or red evidence pins.
 
 ---
 

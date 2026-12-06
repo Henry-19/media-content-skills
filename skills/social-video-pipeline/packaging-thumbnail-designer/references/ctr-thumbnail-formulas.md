@@ -2,9 +2,9 @@
 
 ## The Color Emotion Matrix
 - **Neon Yellow (`#FFE600`):** Highest daytime mobile visibility; creates instant intrigue.
-- **Electric Blue / Cyan (`#00E5FF`):** Associated with intelligence, future, AI, high-tech trust.
-- **Hot Coral / Crimson (`#FF1744`):** Urgency, warnings, critical mistakes, high-stakes finance.
-- **Emerald Green (`#00E676`):** Wealth, growth, approved status, profit confirmation.
+- **Bright Cyan (`#00F0FF`):** Associated with intelligence, future, AI, high-tech trust.
+- **Bright Coral Red (`#FF3344`):** Urgency, warnings, critical mistakes, high-stakes finance.
+- **Neon Lime Green (`#00FF66`):** Wealth, growth, approved status, profit confirmation.
 
 ## The Squint Test
 Before publishing any thumbnail:

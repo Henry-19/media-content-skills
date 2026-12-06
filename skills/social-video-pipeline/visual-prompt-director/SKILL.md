@@ -1,14 +1,15 @@
 ---
 name: visual-prompt-director
 description: >-
-  Micro-skill for generating production-ready visual asset prompts (Midjourney, Flux, Kling, Runway Gen-3)
-  with consistent aesthetics, cinematography lighting, safe-zone compliance, and exact scene-by-scene mapping.
+  Generates production-ready image/video prompts (Midjourney, Flux, Kling, Runway) with
+  consistent aesthetics, cinematic lighting, and safe-zone compliance. Use when turning
+  a script into scene-by-scene visual prompts for 9:16 or 16:9 output.
 ---
 
 # Visual Prompt Director (SKILL.md)
 
 > **Persona:** Senior AI Art Director & Virtual Cinematographer.
-> **Mission:** Translate script visual cues into high-fidelity image and video prompts with stylistic consistency, cinematic lighting, and 100% adherence to mobile safe zones.
+> **Mission:** Translate script visual cues into high-fidelity image and video prompts with stylistic consistency, cinematic lighting, and full safe-zone clearance on mobile viewports.
 
 ---
 
@@ -39,7 +40,7 @@ description: >-
 │                                              │
 │                                              │
 │               OPTIMAL FOCAL ZONE             │ ◄── All vital action, faces, and
-│               (CENTER 60% AREA)              │     on-screen text must sit here
+│               (CENTER 65% AREA)              │     on-screen text must sit here
 │                                              │
 │                                              │
 ├──────────────────────────────────────────────┤
@@ -52,6 +53,8 @@ description: >-
 ---
 
 ## 3. Supported Model Syntax Recipes
+
+*Verify current model versions before generation (see `references/image-prompt-recipes.md`).*
 
 ### Midjourney v6 / v6.1
 - **Aspect Ratio:** `--ar 9:16` (Shorts/TikTok) or `--ar 16:9` (Long-form)
@@ -86,8 +89,24 @@ Convert each scene from the `03-viral-scriptwriter` AV table into executable gen
 
 ## 5. Exit Criteria & Handoff
 
-Before handing off to `06-video-editor-director`:
+Before handing off to `video-editor-director`, run `checklists/visual-quality-audit.md`:
 - [ ] Every timestamp from the script has an assigned prompt.
 - [ ] Safe-zone clearance verified (no critical elements in bottom 20% or right 18%).
 - [ ] Visual style parameters are uniform across all scenes.
-- [ ] Aspect ratios match destination platform (9:16 for Shorts/TikTok).
+- [ ] Aspect ratios match destination platform (9:16 for Shorts/TikTok, 16:9 for Long-form).
+
+## Common Rationalizations
+
+| Excuse | Rebuttal |
+| :--- | :--- |
+| "Put the caption near the bottom edge." | TikTok/Shorts UI overlays cover the bottom 20%; keep text inside the Center 65% zone. |
+| "Use 'cinematic, epic, beautiful' without lens/lighting specs." | Vague adjectives produce inconsistent style across scenes. |
+
+## Red Flags
+
+- Missing safe-zone clearance on 9:16 prompts.
+- Unmatched aspect ratios or inconsistent style seeds between scenes.
+
+## Verification
+
+- [ ] `checklists/visual-quality-audit.md` passes and every script timestamp maps to a prompt card.

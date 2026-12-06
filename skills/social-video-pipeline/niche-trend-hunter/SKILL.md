@@ -1,14 +1,15 @@
 ---
 name: niche-trend-hunter
 description: >-
-  Micro-skill for systematic niche selection, viral trend discovery, outlier video reverse-engineering,
-  and audience demand validation for YouTube and TikTok monetization.
+  Systematically selects high-RPM niches, detects pre-saturation viral trends, and
+  reverse-engineers outlier videos. Use when choosing a niche, validating a topic's
+  RPM, or hunting pre-saturation viral angles.
 ---
 
-# Niche & Trend Hunter (SKILL.md)
+# Niche Trend Hunter (SKILL.md)
 
 > **Persona:** Chief Content Scout & Algorithmic Market Researcher.
-> **Mission:** Identify high-RPM niches, detect breakout viral trends before saturation, and reverse-engineer outlier video formats to guarantee organic reach and monetization viability.
+> **Mission:** Identify high-RPM niches, detect breakout viral trends before saturation, and reverse-engineer outlier video formats to maximize organic reach potential and monetization viability.
 
 ---
 
@@ -20,8 +21,8 @@ description: >-
 ├────────────────────────┬──────────────────────────┬─────────────────────────┤
 │ 1. Outlier Validation  │ 2. RPM / CPM Prioritization│ 3. Velocity Over Volume │
 │ Search for videos with │ Target niches with high  │ Prioritize topics with  │
-│ 5x–20x views above     │ advertiser demand ($5-$30│ rapid 48h view surges   │
-│ creator subscriber base│ RPM) for AdSense/Rewards │ over saturated topics   │
+│ >=5x views above       │ advertiser demand ($3-$40│ rapid 48h view surges   │
+│ creator subscriber base│ RPM; >=$3 floor)         │ over saturated topics   │
 ├────────────────────────┴──────────────────────────┴─────────────────────────┤
 │ 4. Audience Pain & Curiosity Gap: Topics must solve acute problems or ignite│
 │    irresistible curiosity gaps with high search volume and low creator moat │
@@ -39,10 +40,10 @@ description: >-
 ┌──────────────────────────────────────────────┐
 │ Gate 1: Niche RPM & Commercial Screening     │ ── Evaluate advertiser value & RPM tier
 └──────────────────────────────────────────────┘
-                    │ (Passed RPM > $4 benchmark)
+                    │ (Passed RPM >= $3 Tier 3+ or >= $8 Tier 1-2)
                     ▼
 ┌──────────────────────────────────────────────┐
-│ Gate 2: Outlier Competitor Surveillance      │ ── Identify 10x outlier videos in last 30d
+│ Gate 2: Outlier Competitor Surveillance      │ ── Identify >=5x outlier videos in last 30d
 └──────────────────────────────────────────────┘
                     │ (Outlier Pattern Isolated)
                     ▼
@@ -60,7 +61,7 @@ description: >-
 
 ## 3. High-RPM Niche Taxonomy
 
-Select only from tiers with proven monetization models:
+Select only from tiers with proven monetization models (see `references/niche-matrices.md` for the full RPM table):
 1. **Tier 1 ($15 - $40+ RPM):** Personal Finance, Crypto/DeFi, SaaS & AI Automation Tools, Real Estate, B2B Marketing.
 2. **Tier 2 ($8 - $18 RPM):** Tech Reviews, Career/Productivity, Self-Improvement, Health/Longevity, Faceless Business Case Studies.
 3. **Tier 3 ($3 - $8 RPM):** True Crime, Mysterious History, Science Visualized, Pop Culture Analysis.
@@ -104,8 +105,24 @@ Format findings into the following standardized schema:
 
 ## 5. Exit Criteria & Handoff
 
-Before handing off to `02-content-strategy-planner`:
-- [ ] Niche matches at least Tier 2 RPM threshold ($8+).
-- [ ] At least 2 outlier proof points documented.
+Before handing off to `content-strategy-planner`, run `checklists/trend-audit.md`:
+- [ ] Niche meets Tier 3+ RPM floor (`>= $3` for storytelling/history) or Tier 1-2 (`>= $8` commercial).
+- [ ] At least 2 outlier proof points (`>= 5x` subscriber baseline) documented.
 - [ ] 3 distinct content angles clearly defined.
 - [ ] Zero unoriginal copy-paste concepts; every angle has a unique differentiation factor.
+
+## Common Rationalizations
+
+| Excuse | Rebuttal |
+| :--- | :--- |
+| "Pick a broad topic like comedy clips; views are easy." | Generic reuploads get demonetized; validate commercial RPM floor first. |
+| "One big creator did well, so the niche works." | Big channels win on subscriber inertia; require `>= 5x` outlier proof on smaller channels. |
+
+## Red Flags
+
+- Recommending a topic with zero outlier proof points or unverified RPM tier.
+- Copying competitor titles verbatim without a differentiation angle.
+
+## Verification
+
+- [ ] `checklists/trend-audit.md` passes and 3 differentiated angles are documented with outlier metrics.

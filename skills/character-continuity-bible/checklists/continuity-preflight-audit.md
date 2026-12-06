@@ -7,8 +7,8 @@ Execute this 12-point verification checklist before sending any rendered video t
 ## 1. Character & Style Continuity
 - [ ] **1. DNA Hash Match:** `dna_sha256` in active `lore-ledger.json` matches the locked `schemas/show-bible.schema.json`.
 - [ ] **2. Cast Consistency:** Every dialogue line maps explicitly to `CHAR_01_KHANG`, `CHAR_02_LINH`, or `CHAR_03_ARCHIVIST` with zero unlisted speaker aliases.
-- [ ] **3. Wardrobe & Accessory Integrity:** No AI B-roll frame or newly cut sprite alters trench coat, burgundy blazer, glasses, or cardigan attributes.
-- [ ] **4. Palette & Ink Compliance:** Visual assets strictly follow `STYLE_NOIR_2D_V1` (`#0B0D12`, `#161B26`, `#E8DFC8`, `#E59A3C`, `#C92A2A`) with bold black ink outlines and zero 3D/photorealistic bleed.
+- [ ] **3. Mascot & Outfit Integrity:** Mascot sprites preserve flat `#FFFFFF` round heads, stick arms, chest-up large scale, and locked colored torsos (slate-blue `#2B4C7E` Khang, crimson `#B83232` Linh, olive-green `#3E4E3A` Archivist).
+- [ ] **4. Palette & Ink Compliance:** Visual assets strictly follow `STYLE_MINIMAL_MASCOT_V1` (`#FFFFFF`, `#2B4C7E`, `#B83232`, `#3E4E3A`, `#FFE600`, `#D93838`) with thick `#0B0D12` marker outlines and zero 3D/photorealistic mascot bleed.
 
 ---
 

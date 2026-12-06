@@ -22,27 +22,27 @@ npx skills add Henry-19/social-video-pipeline -g
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                             │
 │  [ Phase 1: Market Intelligence & Strategy ]                                │
-│    ├── 01-niche-trend-hunter          (RPM Tiers, Outlier Detection)        │
-│    └── 02-content-strategy-planner    (30-Day Calendars, 70-20-10 Rule)     │
+│    ├── niche-trend-hunter             (RPM Tiers, Outlier Detection)        │
+│    └── content-strategy-planner       (30-Day Calendars, 70-20-10 Rule)     │
 │                         │                                                   │
 │                         ▼                                                   │
 │  [ Phase 2: Creative Narrative & Scripting ]                                │
-│    └── 03-viral-scriptwriter          (3s Hook, Retention Pacing, AV Table) │
+│    └── viral-scriptwriter             (3s Hook, Retention Pacing, AV Table) │
 │                         │                                                   │
 │                         ▼                                                   │
 │  [ Phase 3: Asset Engineering & Pre-Production ]                            │
-│    ├── 04-visual-prompt-director      (Flux/Midjourney/Kling 9:16 Prompts)  │
-│    └── 05-voiceover-audio-engineer    (TTS SSML, SFX Cues, LUFS Mastering)  │
+│    ├── visual-prompt-director         (Flux/Midjourney/Kling 9:16 Prompts)  │
+│    └── voiceover-audio-engineer       (TTS SSML, SFX Cues, LUFS Mastering)  │
 │                         │                                                   │
 │                         ▼                                                   │
 │  [ Phase 4: Assembly & Post-Production ]                                    │
-│    ├── 06-video-editor-director       (1.5s Pacing, Kinetic Captions, H.264)│
-│    └── 07-packaging-thumbnail-designer(Rule of 3, Squint Test, A/B Specs)  │
+│    ├── video-editor-director          (1.5s Pacing, Kinetic Captions, H.264)│
+│    └── packaging-thumbnail-designer   (Rule of 3, Squint Test, A/B Specs)  │
 │                         │                                                   │
 │                         ▼                                                   │
 │  [ Phase 5: Distribution & Monetization ]                                   │
-│    ├── 08-seo-distribution-optimizer  (50-Char Titles, 2x2x2 Tags, Schedule)│
-│    └── 09-monetization-funnel-architect(SaaS Affiliates, AdSense, Leads)    │
+│    ├── seo-distribution-optimizer     (55-Char Titles, 2x2x2 Tags, Schedule)│
+│    └── monetization-funnel-architect  (SaaS Affiliates, AdSense, Leads)    │
 │                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -53,15 +53,15 @@ npx skills add Henry-19/social-video-pipeline -g
 
 | Step | Micro-Skill Name | Core Responsibility | Primary Output |
 | :--- | :--- | :--- | :--- |
-| **01** | [`01-niche-trend-hunter`](file:///d:/SkillAgent/social-video-pipeline/skills/01-niche-trend-hunter/SKILL.md) | High-RPM niche selection & outlier competitor research | Niche Opportunity Card & 3 Content Angles |
-| **02** | [`02-content-strategy-planner`](file:///d:/SkillAgent/social-video-pipeline/skills/02-content-strategy-planner/SKILL.md) | 30-day cross-platform roadmap & series framework | Publishing Calendar & 5-Video Batch Queue |
-| **03** | [`03-viral-scriptwriter`](file:///d:/SkillAgent/social-video-pipeline/skills/03-viral-scriptwriter/SKILL.md) | 3-second hooks, open loops, and AV formatting | Complete Two-Column AV Script |
-| **04** | [`04-visual-prompt-director`](file:///d:/SkillAgent/social-video-pipeline/skills/04-visual-prompt-director/SKILL.md) | Midjourney / Flux / Kling scene generation prompts | Scene Prompt Sheet with Safe Zones |
-| **05** | [`05-voiceover-audio-engineer`](file:///d:/SkillAgent/social-video-pipeline/skills/05-voiceover-audio-engineer/SKILL.md) | Neural TTS, phonetic tuning, SFX cues, LUFS mastering | Spoken Audio Block & SFX Timeline Cue Sheet |
-| **06** | [`06-video-editor-director`](file:///d:/SkillAgent/social-video-pipeline/skills/06-video-editor-director/SKILL.md) | Cut velocity (1.5s-2.5s), kinetic typography, render specs| Timeline Assembly Cue & Export Configuration |
-| **07** | [`07-packaging-thumbnail-designer`](file:///d:/SkillAgent/social-video-pipeline/skills/07-packaging-thumbnail-designer/SKILL.md) | High-CTR thumbnail engineering & TikTok cover cards | Multi-Variant A/B Packaging Spec |
-| **08** | [`08-seo-distribution-optimizer`](file:///d:/SkillAgent/social-video-pipeline/skills/08-seo-distribution-optimizer/SKILL.md) | Title optimization (<55 chars), 2x2x2 tags, descriptions | Ready-to-Publish Metadata Package |
-| **09** | [`09-monetization-funnel-architect`](file:///d:/SkillAgent/social-video-pipeline/skills/09-monetization-funnel-architect/SKILL.md) | AdSense, SaaS recurring affiliates, digital products | Channel Monetization & Bio Funnel Plan |
+| **01** | [`niche-trend-hunter`](skills/niche-trend-hunter/SKILL.md) | High-RPM niche selection & outlier competitor research | Niche Opportunity Card & 3 Content Angles |
+| **02** | [`content-strategy-planner`](skills/content-strategy-planner/SKILL.md) | 30-day cross-platform roadmap & series framework | Publishing Calendar & 5-Video Batch Queue |
+| **03** | [`viral-scriptwriter`](skills/viral-scriptwriter/SKILL.md) | 3-second hooks, open loops, and AV formatting | Complete Two-Column AV Script |
+| **04** | [`visual-prompt-director`](skills/visual-prompt-director/SKILL.md) | Midjourney / Flux / Kling scene generation prompts | Scene Prompt Sheet with Safe Zones |
+| **05** | [`voiceover-audio-engineer`](skills/voiceover-audio-engineer/SKILL.md) | Neural TTS, phonetic tuning, SFX cues, LUFS mastering | Spoken Audio Block & SFX Timeline Cue Sheet |
+| **06** | [`video-editor-director`](skills/video-editor-director/SKILL.md) | Cut velocity (1.5s-2.5s), kinetic typography, render specs| Timeline Assembly Cue & Export Configuration |
+| **07** | [`packaging-thumbnail-designer`](skills/packaging-thumbnail-designer/SKILL.md) | High-CTR thumbnail engineering & TikTok cover cards | Multi-Variant A/B Packaging Spec |
+| **08** | [`seo-distribution-optimizer`](skills/seo-distribution-optimizer/SKILL.md) | Title optimization (<55 chars), 2x2x2 tags, descriptions | Ready-to-Publish Metadata Package |
+| **09** | [`monetization-funnel-architect`](skills/monetization-funnel-architect/SKILL.md) | AdSense, SaaS recurring affiliates, digital products | Channel Monetization & Bio Funnel Plan |
 
 ---
 
@@ -73,9 +73,9 @@ Instruct an agent:
 
 ### Option B: Standalone Micro-Skill Execution
 Each micro-skill is fully modular and self-contained with its own `SKILL.md`, `references/`, and `checklists/`. You can invoke any individual step:
-- Only need a viral script? Load `03-viral-scriptwriter`.
-- Only need high-converting thumbnails? Load `07-packaging-thumbnail-designer`.
-- Only need image prompts for Midjourney or Flux? Load `04-visual-prompt-director`.
+- Only need a viral script? Load `viral-scriptwriter`.
+- Only need high-converting thumbnails? Load `packaging-thumbnail-designer`.
+- Only need image prompts for Midjourney or Flux? Load `visual-prompt-director`.
 
 ---
 

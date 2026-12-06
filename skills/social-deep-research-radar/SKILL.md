@@ -1,10 +1,10 @@
 ---
 name: social-deep-research-radar
 description: >-
-  Proactive multi-source social and technical trend research radar (last 30 days).
-  Scans GitHub, Hacker News, Reddit, X, YouTube, and TikTok signals in parallel,
-  cross-verifies claims and repositories, separates genuine practitioner consensus
-  from hype, and outputs an evidence-grounded briefing with ranked actionable takeaways.
+  Proactive multi-source social and technical trend radar (last 30 days) across GitHub,
+  Hacker News, Reddit, X, YouTube, and TikTok, ending in Adopt/Trial/Watch/Skip
+  verdicts. Use when researching a topic, tool, or emerging trend across recent
+  practitioner discussions.
 ---
 
 # Social & Tech Deep Research Radar (SKILL.md)
@@ -58,12 +58,34 @@ Proactively investigates any topic, tool, or emerging trend across the last 30 d
 3. **Practitioner Consensus vs. Real Gotchas:** What works in production vs. recurring complaints/limitations reported on Reddit/HN/GitHub Issues.
 4. **Recommended Next Actions:** Exact commands, links to inspect deeper (handoff to `social-link-knowledge-extractor` for deep video breakdowns or `meta-skill-synthesizer` for skill forging).
 
+### Example Commands & Radar Brief
+```bash
+gh search repos "<topic>" --sort stars --limit 10 --json fullName,stargazersCount,pushedAt,licenseInfo
+gh repo view <owner/repo> --json description,stargazerCount,pushedAt,licenseInfo,issues
+```
+- **Example BLUF:** "In the last 30 days, practitioners converged on `<tool>` (`owner/repo`, MIT, pushed 2 days ago) for X, while flagging Y latency gotcha on Windows."
+- **Verdict:** `Trial` on non-critical paths; `Watch` for v2 stability.
+
 ---
 
 ## 4. Constraints & Guardrails
 
 - **Zero Uncited Claims:** Every metric, benchmark, or trend claim must cite its source and approximate date.
 - **No Auth/CAPTCHA Bypass:** Use public search, `gh` CLI, and sanctioned APIs only; never bypass login walls or anti-bot gates.
-- **Sole Author Git Attribution:** Commits must have strictly one author (`git config user.name` & `user.email`), zero `Co-authored-by:` trailers, and standalone `git push`.
+- **Git Policy:** Follow `references/shared/git-policy.md`.
+
+## Common Rationalizations
+
+| Excuse | Rebuttal |
+| :--- | :--- |
+| "Summarize from memory; this tool hasn't changed." | Tooling ecosystems shift monthly; verify last-30-day releases and `gh repo view`. |
+| "Trust the viral X/TikTok thread alone." | Cross-check across at least 3 source classes (GitHub + HN/Reddit + Creator signal). |
+
+## Red Flags
+
+- Citing repos or star counts without live `gh repo view` / search verification.
+- Missing `Adopt / Trial / Watch / Skip` verdicts or source dates.
+
+## Verification
 
 See `checklists/research-radar-audit.md` before delivering any research brief.
