@@ -58,8 +58,8 @@ When cloud APIs (ElevenLabs, Edge-TTS) are unavailable, rate-limited, or require
   - **F5-TTS (`SWivid/F5-TTS`):** Flow-matching / diffusion-based zero-shot prosody cloning.
   - **VietVoice-TTS (`nguyenvulebinh/VietVoice-TTS`):** FastSpeech2-based Vietnamese TTS with regional accents (Northern/Central/Southern).
 - **Loanword Phonetic Sanitation (Non-English Models):** Pure Vietnamese models (e.g., Piper) spell out raw English acronyms/terms letter-by-letter. Keep on-screen text in standard English (`token`, `API`, `JSON`, `GitHub`), but transliterate the spoken TTS script phonetically so delivery stays fluid.
-- **Scene-Segmented Pacing (Anti-Monotone Rule):** Never synthesize an entire 30–60s narration in one monolithic call. Split by scene/sentence, vary `length_scale` slightly (faster on hooks, deliberate on metrics/CTA), and inject explicit silence gaps (`0.30s–0.50s`) between clauses and scene transitions.
-- **Safe FFmpeg Mixing:** Resample all stems to `48000 Hz` before `amix`, and avoid unbounded `apad` filters with `-shortest` (generate bounded SFX tracks matching exact video duration).
+- **Scene-Segmented Pacing & Gentle Pitch Contour (Anti-Monotone Rule):** Never synthesize an entire 30–90s narration in one monolithic call. Split by scene/sentence, vary `length_scale` slightly (faster on hooks, deliberate on metrics/CTA), and inject explicit silence gaps (`0.25s–0.50s`) between clauses and scene transitions. When adding subtle pitch inflection via FFmpeg `asetrate`, ALWAYS read the actual `src_sr` (e.g., `22050 Hz` for Piper) from the synthesized `.wav` header first and cap pitch shift to a gentle `±2%` (`[0.98, 1.02]`) so voice timbre stays warm without robotic/chipmunk distortion.
+- **Safe FFmpeg Mixing:** Resample all stems to `48000 Hz` before `amix` (`loudnorm=I=-15:TP=-1.5:LRA=11`), and avoid unbounded `apad` filters with `-shortest` (generate bounded SFX tracks matching exact video duration).
 
 ---
 
