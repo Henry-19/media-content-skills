@@ -4,7 +4,7 @@ Production-grade AI Agent Skills for end-to-end YouTube Shorts, TikTok, and long
 
 Compatible with **Google Antigravity**, **Claude Code**, **Cursor**, **Codex**, and any agent supporting [`skills.sh`](https://skills.sh).
 
-[![skills.sh](https://img.shields.io/badge/skills.sh-10_Skills-0a0a0a?style=for-the-badge)](https://skills.sh)
+[![skills.sh](https://img.shields.io/badge/skills.sh-11_Skills-0a0a0a?style=for-the-badge)](https://skills.sh)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
 ---
@@ -12,7 +12,7 @@ Compatible with **Google Antigravity**, **Claude Code**, **Cursor**, **Codex**, 
 ## Quick Install
 
 ```bash
-# Install all 10 Media & Content skills
+# Install all 11 Media & Content skills
 npx skills add Henry-19/media-content-skills --all -g
 
 # Or pick interactively
@@ -21,13 +21,14 @@ npx skills add Henry-19/media-content-skills -g
 
 ---
 
-## Included Skills (10)
+## Included Skills (11)
 
-### Character Continuity & Storytelling (1 Skill)
+### Character Continuity, 2D Animation Studio & Storytelling (2 Skills)
 
 | Skill | Description | Path |
 | :--- | :--- | :--- |
 | **`character-continuity-bible`** | Immutable 2D mascot character DNA, sprite layering, and dual-format (16:9 & 9:16) episodic continuity. | [`skills/character-continuity-bible`](skills/character-continuity-bible) |
+| **`2d-animation-studio-architect`** | Local-first 2D animation studio architecture: FK/IK puppet rigging, spring physics, Rhubarb viseme lip-sync, audio-first Scene Graph JSON & 4-track NLE timelines. | [`skills/2d-animation-studio-architect`](skills/2d-animation-studio-architect) |
 
 ### 9-Stage Social Video Production Pipeline (`skills/social-video-pipeline/` — 9 Skills)
 
@@ -50,7 +51,7 @@ npx skills add Henry-19/media-content-skills -g
 - **[`agent-governance-skills`](https://github.com/Henry-19/agent-governance-skills)** — Execution velocity, stage-gates, token optimization & YAGNI (5 skills)
 - **[`software-engineering-skills`](https://github.com/Henry-19/software-engineering-skills)** — 6-agent dev squad, Rust systems/FFI, AST graphs, RLS, CLI harnesses & UI/UX (12 skills)
 - **[`office-document-skills`](https://github.com/Henry-19/office-document-skills)** — BLUF document intelligence, STEM Word/Typst/Excel & PPTX/Draw.io decks (6 skills)
-- **[`media-content-skills`](https://github.com/Henry-19/media-content-skills)** *(this repo)* — 9-stage social video pipeline & 2D character continuity bible (10 skills)
+- **[`media-content-skills`](https://github.com/Henry-19/media-content-skills)** *(this repo)* — 9-stage social video pipeline, 2D animation studio architecture & character continuity bible (11 skills)
 
 ---
 
