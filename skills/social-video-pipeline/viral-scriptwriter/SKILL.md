@@ -84,6 +84,7 @@ Before finalizing any spoken script, caption, or narration (apply `humanizer-ant
 - **Ban Telltale AI Clichés:** Strip robotic filler phrases (*"delve into"*, *"tapestry"*, *"game-changer"*, *"in today's fast-paced world"*, *"it's not just X, it's Y"*, *"unlock the power of"*).
 - **Break Robotic Symmetry:** Vary sentence length and rhythm; replace repetitive 3-item rhetorical lists and overly formal transitions (*"Furthermore"*, *"Moreover"*, *"In conclusion"*) with direct conversational speech.
 - **Read-Aloud Compression:** If a line sounds unnatural when spoken aloud in one breath, rewrite it in plain vernacular matching the creator's voice.
+- **Multi-Hook Options & Fact-Verification Table (Conditional):** When the user requests hook alternatives or fact-checked educational/historical scripts, optionally provide 3–5 candidate opening hooks and a concise claim-to-source verification table.
 
 ---
 

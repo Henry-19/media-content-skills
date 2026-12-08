@@ -73,6 +73,7 @@ description: >-
 ## 4. Execution Protocol: Generating Scene Prompt Cues
 
 Convert each scene from the `03-viral-scriptwriter` AV table into executable generation prompts:
+- **Style-Drift Lock (Recommended for Multi-Scene Stories):** To prevent visual style drift across `~8s` voice-aligned scenes, reuse a fixed style prompt prefix and pass a reference anchor image (`--cref` or image-to-image reference) when consistency is required.
 
 ```markdown
 ### Scene [N] Prompt Card ([Timestamp])
