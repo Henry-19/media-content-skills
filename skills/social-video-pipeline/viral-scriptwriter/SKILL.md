@@ -85,6 +85,7 @@ Before finalizing any spoken script, caption, or narration (apply `humanizer-ant
 - **Break Robotic Symmetry:** Vary sentence length and rhythm; replace repetitive 3-item rhetorical lists and overly formal transitions (*"Furthermore"*, *"Moreover"*, *"In conclusion"*) with direct conversational speech.
 - **Read-Aloud Compression:** If a line sounds unnatural when spoken aloud in one breath, rewrite it in plain vernacular matching the creator's voice.
 - **Multi-Hook Options & Fact-Verification Table (Conditional):** When the user requests hook alternatives or fact-checked educational/historical scripts, optionally provide 3–5 candidate opening hooks and a concise claim-to-source verification table.
+- **Competitor Remix & Comment-Trigger Ending:** Analyze 2–3 top-performing competitor videos in the niche for hook angle, pacing (145–165 WPM for Shorts, 165–185 WPM for long-form storytelling), and structural beats—then remix the structure with original commentary and a fresh angle (never copy verbatim). Close the final scene with a concise, low-friction engagement question (e.g., asking viewers which tool/option they prefer) to drive comments.
 
 ---
 
